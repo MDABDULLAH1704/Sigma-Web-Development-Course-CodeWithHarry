@@ -1,0 +1,9 @@
+/* index.css is used for whole app */
+* {
+  padding: 0;
+  margin: 0;
+}
+
+.cards {
+  display: flex;
+}
