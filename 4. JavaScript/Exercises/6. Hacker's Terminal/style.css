@@ -1,0 +1,11 @@
+body {
+    background-image: url("hacker1.jpg");
+    background-size: cover;
+}
+
+h1 {
+    color: rgb(40, 255, 29);
+    margin-left: 5vw;
+    margin-top: 7vh;
+    font-size: 2.5em;
+}

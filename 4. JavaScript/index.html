@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h2 id="demo1">Ali</h2>
+    <h2 id="demo2">Ali</h2>
+    <h2 id="demo3">Ali</h2>
+    <h2 id="demo4"> </h2>
+    <h2 id="demo5"> </h2>
+
+
+
+
+    <script>
+        let a = parseInt(prompt("Enter first number: "));
+        document.getElementById("demo1").innerHTML = a;
+        let operation = (prompt("Operation you want to perform: +  -  *  /"));
+        document.getElementById("demo2").innerHTML = operation;
+        let b = parseInt(prompt("Enter second number: "));
+        document.getElementById("demo3").innerHTML = b;
+        let random = Math.random();
+
+        if (operation == '+') {
+            if (random < 0.10) {
+                console.log(a - b);
+            }
+            else {
+                console.log(a + b);
+            }
+        }
+        else if (operation == '-') {
+            if (random < 0.10) {
+                console.log(a / b);
+            }
+            else {
+                console.log(a - b);
+            }
+
+        }
+        else if (operation == '*') {
+            if (random < 0.10) {
+                console.log(a + b);
+            }
+            else {
+                console.log(a * b);
+            }
+        }
+        else if (operation == '/') {
+            if (random < 0.10) {
+                console.log(a ** b);
+            }
+            else {
+                console.log(a / b);
+            }
+        }
+        else {
+            console.log("Please enter the correct operation :(");
+        }
+    </script>
+
+
+</body>
+
+</html>
